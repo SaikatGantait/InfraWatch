@@ -1,4 +1,4 @@
-# PulseStack
+# InfraWatch
 
 PulseStack is a **real-time cloud monitoring and metrics dashboard** built with Spring Boot, Kafka, Redis, Elasticsearch, and React.
 
@@ -15,8 +15,3 @@ PulseStack is a **real-time cloud monitoring and metrics dashboard** built with 
 - Database: PostgreSQL + Elasticsearch
 - Deployment: Docker / Docker Compose
 
-## Running Locally
-1. Clone the repo
-```bash
-git clone https://github.com/your-username/PulseStack.git
-cd PulseStack
