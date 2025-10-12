@@ -1,6 +1,6 @@
 # InfraWatch
 
-PulseStack is a **real-time cloud monitoring and metrics dashboard** built with Spring Boot, Kafka, Redis, Elasticsearch, and React.
+InfraWatch is a **real-time cloud monitoring and metrics dashboard** built with Spring Boot, Kafka, Redis, Elasticsearch, and React.
 
 ## Features
 - Real-time system metrics (CPU, memory, requests)
