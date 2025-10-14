@@ -1,4 +1,4 @@
-package com.infrawatch.service;
+
 
 import com.infrawatch.model.Metric;
 import org.springframework.messaging.simp.SimpMessagingTemplate;
@@ -27,6 +27,6 @@ public class DummyMetricsService {
         );
 
         messagingTemplate.convertAndSend("/topic/metrics", metric);
-        System.out.println("í³Š Sent metrics: " + metric);
+        System.out.println("Sent metrics: " + metric);
     }
 }
