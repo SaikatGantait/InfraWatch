@@ -1,0 +1,14 @@
+{
+  "name": "infrawatch-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@stomp/stompjs": "^7.0.0",
+    "chart.js": "^4.4.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "scripts": {
+    "start": "react-scripts start"
+  }
+}
