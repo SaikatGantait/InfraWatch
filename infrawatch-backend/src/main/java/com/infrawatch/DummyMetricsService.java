@@ -19,7 +19,7 @@ public class DummyMetricsService {
 
     @Scheduled(fixedRate = 2000)
     public void publishMetrics() {
-        Metric metric = new Metric(
+        Metric metric = new Metric( 
                 30 + random.nextDouble() * 70,  // CPU %
                 20 + random.nextDouble() * 60,  // Memory %
                 10 + random.nextDouble() * 80,  // Disk %
@@ -30,3 +30,4 @@ public class DummyMetricsService {
         System.out.println("Sent metrics: " + metric);
     }
 }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
