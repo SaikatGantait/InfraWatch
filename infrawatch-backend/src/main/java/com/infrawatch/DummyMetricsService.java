@@ -1,4 +1,4 @@
-package com.infrawatch.service;
+
 
 import com.infrawatch.model.Metric;
 import org.springframework.messaging.simp.SimpMessagingTemplate;
@@ -19,7 +19,7 @@ public class DummyMetricsService {
 
     @Scheduled(fixedRate = 2000)
     public void publishMetrics() {
-        Metric metric = new Metric(
+        Metric metric = new Metric( 
                 30 + random.nextDouble() * 70,  // CPU %
                 20 + random.nextDouble() * 60,  // Memory %
                 10 + random.nextDouble() * 80,  // Disk %
@@ -27,6 +27,7 @@ public class DummyMetricsService {
         );
 
         messagingTemplate.convertAndSend("/topic/metrics", metric);
-        System.out.println("í³Š Sent metrics: " + metric);
+        System.out.println("Sent metrics: " + metric);
     }
 }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
